@@ -1,119 +1,119 @@
 # 🍽️ Swiggy Restaurant Analytics Dashboard | Power BI
 
-## 📌 Project Overview
+An interactive Power BI project analyzing Swiggy restaurant listings, menu items, prices, ratings and geographic distribution across India.
 
-This project presents an interactive **Swiggy Restaurant Analytics Dashboard** developed using Microsoft Power BI. It analyzes restaurant information, menu items, food prices, ratings, food categories, and geographical distribution across different states and cities in India.
+## Dashboard preview
 
-The dashboard transforms raw data into meaningful visual insights through interactive charts, KPI cards, maps, and filters.
-
-## 🎯 Project Objectives
-
-- Analyze restaurant distribution across Indian states and cities.
-- Identify cities with the highest number of restaurant listings.
-- Understand vegetarian and non-vegetarian menu distribution.
-- Analyze food prices across different categories.
-- Identify the most expensive menu dishes.
-- Explore restaurant ratings and food price patterns.
-- Understand monthly restaurant listing trends.
-
-## 📊 Dashboard Pages
-
-### 1. Overview Dashboard
-- Total Restaurants
-- Total Menu Items
-- Average Restaurant Rating
-- Average Food Price
-- Food Type Distribution
-- Top 10 Cities by Restaurant Count
-- Monthly Restaurant Listing Trend
-- Top 10 Restaurants by Average Rating
+### 1. Overview
+![Swiggy dashboard overview](Screenshots/Overview.png)
 
 ### 2. Restaurants Analysis
-- India Map showing restaurant distribution by state
-- Total Restaurants by State
-- Top 10 Cities by Restaurant Count
-- Top 10 Restaurant Locations
-- Restaurant Distribution by State
-- Monthly Restaurant Listing Trend
-- Interactive state-level tooltip information
+![Swiggy restaurants analysis](Screenshots/Restaurants-Analysis.png)
 
 ### 3. Price Analysis
-- Average Food Price
-- Highest Food Price
-- Lowest Food Price
-- Median Food Price
-- Total Menu Items
-- Price Standard Deviation
-- Food Price Distribution by Price Range
-- Average Price by Food Category
-- Veg vs Non-Veg Average Price Comparison
-- Top 10 Most Expensive Dishes
-- Average Price by State
-- Price vs Rating Analysis with Trend Line
+![Swiggy price analysis](Screenshots/Price-Analysis.png)
 
-## 🛠️ Tools & Technologies
+## Project at a glance
 
-- **Power BI Desktop** – Dashboard development and visualization
-- **Power Query** – Data cleaning and transformation
-- **DAX** – Measures and calculated columns
-- **Microsoft Excel** – Data preparation
-- **SQL / MySQL** – Data exploration and analysis
+| Metric | Dashboard value |
+|---|---:|
+| Restaurant listings | 984 |
+| States represented | 28 |
+| Cities represented | 28 |
+| Menu records | Approximately 197K |
+| Average restaurant rating | 4.34 / 5 |
+| Average food price | ₹268.51 |
 
-## 📂 Dataset Information
+*Values above are those displayed in the uploaded dashboard screenshots. Counts and averages reflect the report's current filters and calculation definitions.*
 
-- Dataset: Swiggy Restaurant and Menu Dataset
-- Total Records: Approximately 197,430
-- Data includes restaurant names, locations, cities, states, food categories, dish names, food types, prices, ratings, and rating counts.
+## Dashboard pages
 
-## 📈 Key Analysis Performed
+### Overview
+- KPI cards for restaurants, menu items, average rating and average food price
+- Top 10 cities by restaurant count
+- Veg and Non-Veg menu distribution
+- Monthly restaurant listing trend
+- Top restaurants by average rating
 
-- Restaurant distribution across states and cities.
-- Restaurant listing trends over time.
-- Vegetarian and non-vegetarian menu analysis.
-- Food price distribution across different price ranges.
-- Category-wise average food price comparison.
-- Highest-priced dishes analysis.
-- State-wise average food price comparison.
-- Relationship between food prices and ratings.
+### Restaurants Analysis
+- India map showing restaurant distribution
+- Restaurant count by state
+- Top 10 states and cities
+- Top restaurant locations
+- State distribution and monthly trend
 
-## ⚙️ Data Preparation
+### Price Analysis
+- Average, highest, lowest and median food prices
+- Food price distribution by price range
+- Average price by food category
+- Veg versus Non-Veg price comparison
+- Top 10 expensive dishes
+- State-wise average price
+- Price versus rating analysis
 
-- Removed unnecessary spaces from text columns.
-- Applied Trim and Clean transformations.
-- Corrected date format and data types.
-- Checked price, rating, and rating count columns for invalid values.
-- Created calculated columns and DAX measures for analysis.
+## Tools and technologies
 
-## 🎨 Dashboard Features
+- **Power BI Desktop** — dashboard development and visualization
+- **Power Query** — data cleaning and transformation
+- **DAX** — measures and calculated columns
+- **MySQL** — data querying and analysis
+- **Microsoft Excel** — data preparation
 
-- Interactive page navigation.
-- State, city, and restaurant filters.
-- KPI cards.
-- Interactive charts and maps.
-- Custom tooltip page.
-- Consistent green-themed dashboard design.
-- Cross-filtering between visuals.
+## Dataset information
 
-## 💡 Key Learnings
+- Dataset: Swiggy restaurant and menu dataset
+- Records: approximately 197,430
+- Fields include restaurant names, locations, cities, states, categories, dish names, food types, prices, ratings and rating counts.
 
-Through this project, I gained practical experience in:
+The source CSV is not included in this repository. Please ensure you have the right to access and use the dataset before redistributing it.
 
-- Data cleaning and transformation using Power Query.
-- Writing DAX measures and calculated columns.
-- Building interactive Power BI dashboards.
-- Creating KPI cards, maps, charts, and tooltips.
-- Applying filters and visual interactions.
-- Presenting data through meaningful visualizations.
+## Repository structure
 
-## 👨‍💻 Author
+```text
+.
+├── Dashboard/
+│   └── swiggydashboard.pbix
+├── Screenshots/
+│   ├── Overview.png
+│   ├── Restaurants-Analysis.png
+│   └── Price-Analysis.png
+├── SQL/
+│   └── swiggy_analysis_queries.sql
+└── README.md
+```
 
-**Amit Gupta**
+## How to use
 
+1. Download `Dashboard/swiggydashboard.pbix`.
+2. Open it in Microsoft Power BI Desktop.
+3. If Power BI requests the source data, connect it to your own authorized copy of the dataset and refresh.
+4. Use the slicers and page navigation to explore the report.
+5. To run the SQL script, create the database/table as described in the script, update the local CSV file path, and enable `LOCAL INFILE` if your MySQL setup requires it.
+
+## Data preparation and analysis
+
+- Applied Trim and Clean transformations to text fields.
+- Checked price, rating and rating-count fields for invalid or negative values.
+- Corrected date formatting and data types.
+- Used SQL queries to explore restaurant counts, trends, food types, ratings and pricing.
+- Built interactive KPI cards, charts, maps, filters and report navigation in Power BI.
+
+## Key takeaways shown in the current report
+
+- The overview displays 984 restaurant listings across 28 states and 28 cities.
+- The report displays approximately 197K menu records.
+- The displayed average rating is 4.34/5 and the displayed average food price is ₹268.51.
+- The food-type visual shows approximately 178K Veg and 19K Non-Veg menu records.
+
+These are dashboard observations, not claims of causal relationships. Use the report filters to explore how results change.
+
+## Author
+
+**Amit Gupta**  
 Aspiring Data Analyst
 
-Skills: Power BI | SQL | Python | Excel | Data Cleaning | Data Visualization
-
+**Skills:** Power BI | SQL | Python | Excel | Power Query | DAX | Data Cleaning | Data Visualization
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
+⭐ If you find this project useful, feel free to explore the report and share feedback.
