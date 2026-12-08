@@ -1,10 +1,10 @@
 # Swiggy Restaurant Analytics Dashboard | Power BI
 
-An interactive data analytics project exploring Swiggy restaurant and menu data using Power BI and MySQL.
+An interactive analytics project exploring Swiggy restaurant and menu data using Power BI and MySQL.
 
 ## Project overview
 
-This project analyzes approximately **197,430 records** from a Swiggy restaurant and menu dataset. It uses SQL for querying and analysis and Power BI for interactive reporting.
+The project analyzes approximately **197,430 records** from a Swiggy restaurant/menu dataset. SQL is used for querying and analysis, and Power BI is used for interactive reporting.
 
 ## Dashboard pages
 
@@ -12,15 +12,13 @@ This project analyzes approximately **197,430 records** from a Swiggy restaurant
 2. **Restaurants Analysis** — state, city and restaurant analysis with interactive filters.
 3. **Price Analysis** — food price distribution, category comparisons and price-versus-rating analysis.
 
-## Tools and technologies
+## Tools
 
-- Microsoft Power BI
-- Power Query
-- DAX
+- Power BI, Power Query and DAX
 - MySQL
 - Microsoft Excel
 
-## Analysis included
+## Analysis
 
 - Restaurant distribution across states and cities
 - Top cities by restaurant count
@@ -31,29 +29,24 @@ This project analyzes approximately **197,430 records** from a Swiggy restaurant
 - State-wise price comparison
 - Price versus rating analysis
 
-## Repository structure
+## Repository contents
 
-```text
-Dashboard/swiggydashboard.pbix
-Screenshots/Overview.webp
-Screenshots/Restaurants-Analysis.webp
-Screenshots/Price-Analysis.webp
-SQL/swiggy_analysis_queries.sql
-README.md
-```
+- `SQL/swiggy_analysis_queries.sql` — MySQL table setup and analysis queries
+- `Dashboard/` — add the Power BI `.pbix` report here
+- `Screenshots/` — add dashboard page screenshots here
 
 ## How to use
 
-1. Download the Power BI report from the `Dashboard` folder.
+1. Download the Power BI report from the `Dashboard` folder once it is added.
 2. Open it using Power BI Desktop.
 3. If prompted, connect the report to the appropriate source data.
-4. Use the slicers and report navigation to explore the analysis.
-5. To reproduce the SQL analysis, open the script in MySQL Workbench, update the CSV path in the data-loading statement, and run it against your local dataset.
+4. Use slicers and report navigation to explore the analysis.
+5. To reproduce SQL analysis, update the CSV path in the SQL script for your computer and run it in MySQL Workbench.
 
 ## Dataset note
 
-The source CSV is not included in this repository. The dataset used during development contained approximately 197,430 records. Do not redistribute the original dataset unless you have permission.
+The source CSV is not included. The dataset used during development contained approximately 197,430 records. Do not redistribute the original dataset unless you have permission.
 
-## Notes
+## Note on restaurant counts
 
-Restaurant counts based on `Restaurant Name` are distinct-name counts. If the same restaurant name appears in different cities or locations, a unique business key or a combined location key may be more appropriate for exact business-level counts.
+Counts based on `Restaurant Name` are distinct-name counts. If the same restaurant name appears in multiple cities or locations, use a stable business ID or a combined location key for exact business-level counts.
